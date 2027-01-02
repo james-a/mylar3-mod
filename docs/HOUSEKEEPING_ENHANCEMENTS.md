@@ -267,6 +267,7 @@ Upstream **v0.11.0** refreshed Manage Comics/Issues (`managecomics.css`, button 
 | 2026-09-01 | — | Merged upstream **v0.11.0** into `ghcr-build`; `mylar/filers.py` and `mylar/webserve.py` auto-merged (fork path-collapse + upstream Print `$Type` dedup; housekeeping endpoints retained). Smoke-test after deploy. |
 | 2026-09-01 | — | **REQ-3** marked **Done** (pagination already in DataTables init); **REQ-6** CBZ ComicInfo validation backlog added (§6); **REQ-UX** styling notes (§UX). |
 | 2026-09-01 | — | **REQ-6.1–6.4:** CBZ-only ComicInfo audit — Notes stamp on metatag (`cbz_metadata.py`, `cmtagmylar.py`); `housekeepingSeriesMetadataAudit`; comic details audit button, icon tint, `IssueInfo` metadata block. |
+| 2027-01-02 | — | Merged upstream **nightly** (JDownloader2 rework, DDL network errors, db lock rollback) into `ghcr-build`; no housekeeping files touched. Local test on port 8090 before publish. |
 
 *Agents: add a row for each merged change affecting this feature.*
 

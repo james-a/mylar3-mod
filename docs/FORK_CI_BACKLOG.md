@@ -30,5 +30,6 @@ On each push to `ghcr-build` (and other non-`stable` / non-`nightly` branches), 
 | 2026-09-01 | Merged upstream **v0.11.0** on `ghcr-build`; no CI workflow changes in merge. Rebuild/push GHCR image when ready to deploy. |
 | 2026-09-01 | **CI-1 done:** explicit `latest` + `{fork.version}-mod.{fork.build}` tags; added `fork.version` / `fork.build` (komga-mod pattern). |
 | 2026-09-01 | GHCR package renamed to `ghcr.io/james-a/mylar3` (was `mylar3-mod`); `fork.build` bumped to `2`. Update NAS compose from old image path. |
+| 2027-01-02 | Merged upstream **nightly** (`3cab379`) on `ghcr-build`: JDownloader2 rework (#55), DDL network error handling (#45), db lock rollback (#57). No conflicts. `fork.version` stays `0.11.0` (no new upstream release); `fork.build` bumped to `5`. |
 
 *Agents: add a row when this backlog or CI behaviour changes.*
